@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+    <title>Home</title>
+</head>
+<body>
+    <h1>this is my homepage</h1>
+    <a href="{% url 'my_about' %}">About</a>
+    <a href="/about">About</a>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatum est mollitia sit, odit enim tenetur repellat laborum aliquid laboriosam, sequi ea quis dolor nesciunt facere! Delectus optio accusantium totam facilis?
+    Incidunt impedit atque ut corporis, blanditiis perferendis repudiandae nostrum provident animi quisquam fugiat suscipit esse delectus eaque beatae commodi nobis! Animi autem natus dolores velit dolorum est nulla amet odio?
+    Autem ea et delectus quaerat suscipit tenetur sunt porro non eius necessitatibus quasi alias nulla at, excepturi aut rerum rem sit culpa eligendi quam, commodi dicta ipsam. Minima, possimus atque?
+    Doloremque ex non tempore ipsam ut perferendis voluptas at dolorem inventore earum unde maiores vitae labore, dignissimos nulla. Nulla dolorum aspernatur soluta ad, saepe vitae nesciunt placeat exercitationem quisquam est.
+    Exercitationem, distinctio? Eaque qui esse laudantium, quas doloribus explicabo sit, reiciendis dignissimos voluptates blanditiis adipisci vero doloremque nam, eos obcaecati laborum quibusdam! Vitae alias amet dolorem, est dolorum deserunt eaque?</p>
+    <img src="{% static 'images/pexel.jpg' %}" alt="pexel image">
+</body>
+</html>
